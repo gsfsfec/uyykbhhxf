@@ -1,13 +1,13 @@
 {
-    "need_app_version": "9.7",
+    "need_app_version": "9.8",
     "ctrl_num": 1,
     "occv": 1,
     "new_title": "今日公告（必读）",
     "new_content": "软件维护中暂时无法使用，打开浏览器搜索：p.pvzh.cn可以使用网页版刷东西",
     "new_cancel_text": "关闭",
     "new_ok_text": "",
-    "old_title": "版本过低｜需更新至V9.7",
-    "old_content": "浏览器搜索：pvzh.cn 即可更新。适配1.67.8版本，且所有旧版本停止维护，请更新至V9.7（适配游戏1.67.8，重置全部设备ID绑定）\n下载方式：浏览器搜索：pvzh.cn 前往官网可以更新或者使用→\n1、UC不限速：https://drive.uc.cn/s/e4dcbd0021824\n2、夸克不限速：https://pan.quark.cn/s/7054e2643167\n3、QQ群文件直接下载：127377148\n如果安装失败请卸载旧版本后重试。链接如果无法复制，请截图本页面，让豆包提取链接然后复制到浏览器访问",
+    "old_title": "版本过低｜需更新至V9.8",
+    "old_content": "浏览器搜索：pvzh.cn 即可更新。适配1.67.8版本，且所有旧版本停止维护，请更新至V9.8（适配游戏1.67.8，重置全部设备ID绑定）\n下载方式：浏览器搜索：pvzh.cn 前往官网可以更新或者使用→\n1、UC不限速：https://drive.uc.cn/s/3a49ba3ea3d84\n2、夸克不限速：https://pan.quark.cn/s/27fc27afa509\n3、QQ群文件直接下载：127377148\n如果安装失败请卸载旧版本后重试。链接如果无法复制，请截图本页面，让豆包提取链接然后复制到浏览器访问",
     "old_ok_text": "点击此处立即更新",
-    "update_url": "https://drive.uc.cn/s/e4dcbd0021824"
+    "update_url": "https://pan.quark.cn/s/27fc27afa509"
 }
