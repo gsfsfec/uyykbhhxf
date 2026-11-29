@@ -1,13 +1,13 @@
 {
-    "need_app_version": "9.8",
+    "need_app_version": "10.0",
     "ctrl_num": 1,
     "occv": 1,
     "new_title": "今日公告（必读）",
     "new_content": "软件维护中暂时无法使用，打开浏览器搜索：p.pvzh.cn可以使用网页版刷东西",
     "new_cancel_text": "关闭",
     "new_ok_text": "",
-    "old_title": "版本过低｜需更新至V9.8",
-    "old_content": "9.8 版本已更新，适配游戏 1.67.8，卡密系统重新接入，需重新补卡：凭消费记录找 QQ 3822035620。\n官网 pvzh.cn 可更新，或使用：\nUC：https://drive.uc.cn/s/3a49ba3ea3d84\n夸克：https://pan.quark.cn/s/27fc27afa509\nQQ群：127377148\n安装失败请卸载旧版后重试。",
+    "old_title": "版本过低｜需更新至V10.0",
+    "old_content": "10.0 版本已更新，适配游戏 1.67.8，卡密系统重新接入，需重新补卡：凭消费记录找 QQ 3822035620。\n官网 pvzh.cn 可更新，或使用：\nUC：https://drive.uc.cn/s/a63a58303a794\n夸克：https://pan.quark.cn/s/16280285deb2\nQQ群：127377148\n安装失败请卸载旧版后重试。",
     "old_ok_text": "点击此处立即更新",
-    "update_url": "https://pan.quark.cn/s/27fc27afa509"
+    "update_url": "https://pan.quark.cn/s/16280285deb2"
 }
